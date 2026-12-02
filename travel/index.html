@@ -5,20 +5,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>ADIALEN TRAVEL | Independent European Travel Video Project</title>
-
-  <meta name="description" content="ADIALEN TRAVEL is an independent European travel video project sharing authentic places, cities, nature and travel experiences through original videos.">
-
-  <meta name="keywords" content="European travel videos, Europe travel, original travel footage, European destinations, ADIALEN TRAVEL">
-
-  <meta name="author" content="ADIALEN TRAVEL">
+  <title>ADIALEN MEDIA TRAVEL | International Tourism Media</title>
+  <meta name="description" content="ADIALEN MEDIA TRAVEL is an independent international tourism media project presenting hotels, SPA resorts, destinations and travel experiences through original video content and commercial partnerships.">
+  <meta name="keywords" content="international tourism media, hotel video presentations, SPA resort promotion, travel video content, tourism partnerships, ADIALEN MEDIA TRAVEL">
+  <meta name="author" content="MB ADIALEN">
   <meta name="robots" content="index, follow">
-
   <link rel="canonical" href="https://adialen.eu/travel/">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="ADIALEN TRAVEL | European Travel Videos">
-  <meta property="og:description" content="Real places, authentic moments and original travel videos from Europe.">
+  <meta property="og:title" content="ADIALEN MEDIA TRAVEL | International Tourism Media">
+  <meta property="og:description" content="Original travel video content, hotel and resort presentations and international tourism partnerships.">
   <meta property="og:url" content="https://adialen.eu/travel/">
 
   <meta name="theme-color" content="#142d3b">
@@ -27,17 +23,22 @@
   {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "ADIALEN TRAVEL",
+    "name": "ADIALEN MEDIA TRAVEL",
     "url": "https://adialen.eu/travel/",
-    "description": "An independent European travel video project sharing original footage of places, cities, nature and travel experiences.",
+    "description": "An independent international tourism media project creating and presenting original travel video content and commercial presentations for hotels, SPA resorts and travel organizers.",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "MB ADIALEN"
+    },
     "sameAs": [
       "https://www.youtube.com/@adialenadialen3716"
     ],
     "knowsAbout": [
-      "European travel",
-      "Travel videos",
-      "European destinations",
-      "Cities and nature"
+      "Tourism media",
+      "Travel video content",
+      "Hotel presentations",
+      "SPA and resort presentations",
+      "Tourism partnerships"
     ]
   }
   </script>
@@ -85,19 +86,38 @@
     }
 
     .logo {
+      color: #ffffff;
       font-size: 23px;
       font-weight: bold;
       letter-spacing: 3px;
-      color: #ffffff;
+      line-height: 1.35;
     }
 
     .logo span {
+      display: block;
       color: #c6ad7d;
+      font-size: 15px;
+      letter-spacing: 4px;
+    }
+
+    .logo small {
+      display: block;
+      color: #e2e9ed;
+      font-size: 9px;
+      letter-spacing: 2px;
+      font-weight: normal;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
     }
 
     nav {
       display: flex;
-      gap: 25px;
+      gap: 22px;
       flex-wrap: wrap;
     }
 
@@ -108,6 +128,26 @@
 
     nav a:hover {
       color: #d7bd8a;
+    }
+
+    .language {
+      display: flex;
+      gap: 6px;
+    }
+
+    .language button {
+      background: transparent;
+      color: white;
+      border: 1px solid #c6ad7d;
+      padding: 6px 10px;
+      cursor: pointer;
+      border-radius: 3px;
+    }
+
+    .language button.active {
+      background: #c6ad7d;
+      color: #142d3b;
+      font-weight: bold;
     }
 
     .hero {
@@ -134,7 +174,7 @@
     }
 
     .hero p {
-      max-width: 720px;
+      max-width: 760px;
       margin: auto auto 32px;
       font-size: 18px;
       color: #e2e9ed;
@@ -177,13 +217,13 @@
     }
 
     .section-heading p {
-      max-width: 700px;
+      max-width: 760px;
       margin: auto;
       color: #68777e;
     }
 
     .intro {
-      max-width: 800px;
+      max-width: 850px;
       margin: auto;
       text-align: center;
       font-size: 17px;
@@ -195,6 +235,31 @@
 
     .dark-section {
       background: #f2f5f5;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+    }
+
+    .service {
+      background: #ffffff;
+      border: 1px solid #e6e9e9;
+      border-radius: 5px;
+      padding: 28px;
+      text-align: center;
+    }
+
+    .service h3 {
+      color: #173747;
+      margin-bottom: 12px;
+      font-size: 20px;
+    }
+
+    .service p {
+      color: #69777e;
+      font-size: 15px;
     }
 
     .media-box {
@@ -229,9 +294,21 @@
     }
 
     .cooperation p {
-      max-width: 750px;
+      max-width: 780px;
       margin: 0 auto 20px;
       color: #dce5e9;
+    }
+
+    .partner-list {
+      max-width: 700px;
+      margin: 25px auto;
+      color: #f0e5d0;
+      text-align: left;
+      display: inline-block;
+    }
+
+    .partner-list li {
+      margin: 10px 0;
     }
 
     .contact-email {
@@ -240,11 +317,8 @@
       font-size: 18px;
       margin-top: 12px;
       border-bottom: 1px solid #c6ad7d;
-    }<p style="margin-top:8px">
-  <a href="/travel/legal.html">
-    Legal Information & Privacy
-  </a>
-</p>
+    }
+
     footer {
       background: #102631;
       color: #d5dfe3;
@@ -257,14 +331,22 @@
       color: #d9c49b;
     }
 
+    footer p + p {
+      margin-top: 8px;
+    }
+
     @media (max-width: 700px) {
       .nav {
         justify-content: center;
       }
 
+      .nav-right {
+        justify-content: center;
+      }
+
       nav {
         justify-content: center;
-        gap: 16px;
+        gap: 14px;
       }
 
       .hero {
@@ -286,13 +368,27 @@
 
 <header>
   <div class="container nav">
-    <a href="#top" class="logo">ADIALEN <span>TRAVEL</span></a>
 
-    <nav>
-      <a href="#about">About</a>
-      <a href="#videos">Our Videos</a>
-      <a href="#cooperation">Cooperation & Contact</a>
-    </nav>
+    <a href="#top" class="logo">
+      ADIALEN
+      <span>MEDIA TRAVEL</span>
+      <small>INTERNATIONAL TOURISM MEDIA</small>
+    </a>
+
+    <div class="nav-right">
+      <nav>
+        <a href="#about" data-en="About" data-lt="Apie mus">About</a>
+        <a href="#services" data-en="Our Services" data-lt="Paslaugos">Our Services</a>
+        <a href="#videos" data-en="Videos" data-lt="Vaizdo turinys">Videos</a>
+        <a href="#cooperation" data-en="Partnerships" data-lt="Partnerystė">Partnerships</a>
+      </nav>
+
+      <div class="language" aria-label="Language selection">
+        <button type="button" id="enButton" class="active" onclick="setLanguage('en')">EN</button>
+        <button type="button" id="ltButton" onclick="setLanguage('lt')">LT</button>
+      </div>
+    </div>
+
   </div>
 </header>
 
@@ -300,130 +396,279 @@
 
   <section class="hero">
     <div class="container">
-      <div class="eyebrow">Independent European Travel Video Project</div>
 
-      <h1>Discover Europe Through Real Travel Moments.</h1>
+      <div class="eyebrow"
+           data-en="International Tourism Media"
+           data-lt="Tarptautinis turizmo medijų projektas">
+        International Tourism Media
+      </div>
 
-      <p>
-        ADIALEN TRAVEL shares original travel videos featuring
-        European places, cities, nature, architecture and everyday
-        moments captured along the way.
+      <h1
+        data-en="Presenting Places. Connecting Travel Experiences."
+        data-lt="Pristatome vietas. Sujungiame kelionių patirtis.">
+        Presenting Places. Connecting Travel Experiences.
+      </h1>
+
+      <p
+        data-en="ADIALEN MEDIA TRAVEL is an independent international tourism media project presenting hotels, SPA resorts, destinations and travel experiences through original video content and individual commercial partnerships."
+        data-lt="ADIALEN MEDIA TRAVEL – nepriklausomas tarptautinis turizmo medijų projektas, pristatantis viešbučius, SPA ir kurortus, kelionių kryptis bei kelionių patirtis per originalų vaizdo turinį ir individualias komercines partnerystes.">
+        ADIALEN MEDIA TRAVEL is an independent international tourism media project presenting hotels, SPA resorts, destinations and travel experiences through original video content and individual commercial partnerships.
       </p>
 
-      <a class="button"
-         href="#videos">
-        Explore Our Videos
+      <a class="button" href="#cooperation"
+         data-en="Explore Partnership"
+         data-lt="Susipažinti su partneryste">
+        Explore Partnership
       </a>
 
       <a class="button button-outline"
          href="https://www.youtube.com/@adialenadialen3716"
-         target="_blank" rel="noopener">
+         target="_blank" rel="noopener"
+         data-en="Visit Our YouTube Channel"
+         data-lt="Apsilankyti YouTube kanale">
         Visit Our YouTube Channel
       </a>
+
     </div>
   </section>
 
   <section id="about">
     <div class="container">
+
       <div class="section-heading">
-        <h2>About ADIALEN TRAVEL</h2>
-        <p>A small independent project inspired by the beauty of Europe.</p>
+        <h2 data-en="About ADIALEN MEDIA TRAVEL"
+            data-lt="Apie ADIALEN MEDIA TRAVEL">
+          About ADIALEN MEDIA TRAVEL
+        </h2>
+
+        <p
+          data-en="An independent tourism media project built around original travel video content."
+          data-lt="Nepriklausomas turizmo medijų projektas, kuriamas remiantis originaliu kelionių vaizdo turiniu.">
+          An independent tourism media project built around original travel video content.
+        </p>
       </div>
 
       <div class="intro">
-        <p>
-          ADIALEN TRAVEL is an independent European travel video project
-          built around authentic places and real experiences.
+
+        <p
+          data-en="ADIALEN MEDIA TRAVEL develops and presents original travel video content, sharing places, cities, nature, architecture and travel experiences through our YouTube channels."
+          data-lt="ADIALEN MEDIA TRAVEL kuria ir pristato originalų kelionių vaizdo turinį, dalijasi vietų, miestų, gamtos, architektūros ir kelionių patirtimis savo YouTube kanaluose.">
+          ADIALEN MEDIA TRAVEL develops and presents original travel video content, sharing places, cities, nature, architecture and travel experiences through our YouTube channels.
         </p>
 
-        <p>
-          We share original footage of cities, landscapes, architecture,
-          nature and interesting places discovered during our travels.
+        <p
+          data-en="The project also offers individual video presentations and promotional content created according to the needs and requests of hotels, SPA resorts and travel organizers."
+          data-lt="Projektas taip pat siūlo individualius vaizdo pristatymus ir reklaminį vaizdo turinį, kuriamą pagal viešbučių, SPA ir kurortų bei kelionių organizatorių poreikius ir pageidavimus.">
+          The project also offers individual video presentations and promotional content created according to the needs and requests of hotels, SPA resorts and travel organizers.
         </p>
 
-        <p>
-          Our aim is simple: to share the beauty and diversity of Europe
-          through genuine travel moments and our own videos.
+        <p
+          data-en="Our role is to provide an independent channel for presenting tourism experiences and to develop meaningful commercial partnerships with tourism businesses."
+          data-lt="Mūsų tikslas – suteikti nepriklausomą kanalą turizmo patirčių pristatymui ir kurti prasmingas komercines partnerystes su turizmo verslais.">
+          Our role is to provide an independent channel for presenting tourism experiences and to develop meaningful commercial partnerships with tourism businesses.
         </p>
+
       </div>
     </div>
   </section>
 
-  <section id="videos" class="dark-section">
+  <section id="services" class="dark-section">
     <div class="container">
+
       <div class="section-heading">
-        <h2>Our Travel Videos</h2>
-        <p>Original footage, real places and authentic travel experiences.</p>
+        <h2 data-en="What We Offer"
+            data-lt="Ką siūlome">
+          What We Offer
+        </h2>
+
+        <p
+          data-en="Video content and promotional opportunities for tourism businesses."
+          data-lt="Vaizdo turinys ir pristatymo galimybės turizmo verslams.">
+          Video content and promotional opportunities for tourism businesses.
+        </p>
+      </div>
+
+      <div class="services">
+
+        <div class="service">
+          <h3 data-en="Original Travel Content"
+              data-lt="Originalus kelionių vaizdo turinys">
+            Original Travel Content
+          </h3>
+          <p
+            data-en="Presentation and publication of original travel footage featuring destinations, cities, nature and places of interest."
+            data-lt="Originalaus kelionių vaizdo turinio apie kelionių kryptis, miestus, gamtą ir lankytinas vietas pristatymas bei publikavimas.">
+            Presentation and publication of original travel footage featuring destinations, cities, nature and places of interest.
+          </p>
+        </div>
+
+        <div class="service">
+          <h3 data-en="Custom Video Presentations"
+              data-lt="Individualūs vaizdo pristatymai">
+            Custom Video Presentations
+          </h3>
+          <p
+            data-en="Creation of new video content according to client requests, project objectives and agreed requirements."
+            data-lt="Naujo vaizdo turinio kūrimas pagal užsakovo pageidavimus, projekto tikslus ir iš anksto suderintus reikalavimus.">
+            Creation of new video content according to client requests, project objectives and agreed requirements.
+          </p>
+        </div>
+
+        <div class="service">
+          <h3 data-en="Promotional Partnerships"
+              data-lt="Reklaminės partnerystės">
+            Promotional Partnerships
+          </h3>
+          <p
+            data-en="Paid presentations, promotional campaigns and longer-term cooperation developed individually with each partner."
+            data-lt="Mokami pristatymai, reklaminės kampanijos ir ilgalaikis bendradarbiavimas, individualiai derinamas su kiekvienu partneriu.">
+            Paid presentations, promotional campaigns and longer-term cooperation developed individually with each partner.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="videos">
+    <div class="container">
+
+      <div class="section-heading">
+        <h2 data-en="Our Travel Video Content"
+            data-lt="Mūsų kelionių vaizdo turinys">
+          Our Travel Video Content
+        </h2>
+
+        <p
+          data-en="Discover original travel moments and places through our YouTube channel."
+          data-lt="Atraskite originalias kelionių akimirkas ir vietas mūsų YouTube kanale.">
+          Discover original travel moments and places through our YouTube channel.
+        </p>
       </div>
 
       <div class="media-box">
-        <h3>Adialen Adialen – YouTube Channel</h3>
 
-        <p>
-          Explore our travel videos featuring European destinations,
-          beautiful cities, nature, architecture and memorable moments.
+        <h3>ADIALEN MEDIA TRAVEL – YouTube</h3>
+
+        <p
+          data-en="Our YouTube channel features original travel Shorts and video content from places, cities, nature and travel experiences. Visit the channel to explore the published videos."
+          data-lt="Mūsų YouTube kanale publikuojami originalūs kelionių Shorts ir vaizdo įrašai apie vietas, miestus, gamtą bei kelionių patirtis. Apsilankykite kanale ir susipažinkite su paskelbtu turiniu.">
+          Our YouTube channel features original travel Shorts and video content from places, cities, nature and travel experiences. Visit the channel to explore the published videos.
         </p>
 
         <a class="button"
            href="https://www.youtube.com/@adialenadialen3716"
-           target="_blank" rel="noopener">
-          Watch Our Videos
+           target="_blank" rel="noopener"
+           data-en="Watch Our YouTube Videos"
+           data-lt="Žiūrėti mūsų YouTube vaizdo įrašus">
+          Watch Our YouTube Videos
         </a>
+
       </div>
     </div>
   </section>
 
   <section id="cooperation" class="cooperation">
     <div class="container">
-      <div class="eyebrow">Cooperation</div>
 
-      <h2>Let's Discover Opportunities Together</h2>
+      <div class="eyebrow"
+           data-en="Commercial Cooperation"
+           data-lt="Komercinis bendradarbiavimas">
+        Commercial Cooperation
+      </div>
 
-      <p>
-        We are open to discussing suitable cooperation with small
-        hotels, local tourism businesses and interesting places
-        in European Union countries.
+      <h2
+        data-en="Let's Build Tourism Partnerships"
+        data-lt="Kurkime turizmo partnerystes">
+        Let's Build Tourism Partnerships
+      </h2>
+
+      <p
+        data-en="ADIALEN MEDIA TRAVEL is open to individual commercial cooperation with tourism businesses interested in presenting their places, services and travel experiences through video content."
+        data-lt="ADIALEN MEDIA TRAVEL kviečia turizmo verslus individualiai komerciškai bendradarbiauti pristatant jų vietas, paslaugas ir kelionių patirtis vaizdo turiniu.">
+        ADIALEN MEDIA TRAVEL is open to individual commercial cooperation with tourism businesses interested in presenting their places, services and travel experiences through video content.
       </p>
 
-      <p>
-        Each idea can be discussed individually. We are starting
-        small and looking for genuine opportunities to grow together.
+      <ul class="partner-list">
+        <li
+          data-en="Independent and boutique hotels"
+          data-lt="Nepriklausomi ir boutique tipo viešbučiai">
+          Independent and boutique hotels
+        </li>
+
+        <li
+          data-en="SPA hotels and resort hotels"
+          data-lt="SPA viešbučiai ir kurortiniai viešbučiai">
+          SPA hotels and resort hotels
+        </li>
+
+        <li
+          data-en="Travel organizers and tour operators"
+          data-lt="Kelionių organizatoriai ir kelionių operatoriai">
+          Travel organizers and tour operators
+        </li>
+      </ul>
+
+      <p
+        data-en="Each project, scope of work, publication format, schedule, price and usage permissions are discussed individually and confirmed in writing before cooperation begins."
+        data-lt="Kiekvieno projekto apimtis, darbai, publikavimo formatas, terminai, kaina ir turinio naudojimo teisės aptariami individualiai ir raštu suderinami prieš pradedant bendradarbiavimą.">
+        Each project, scope of work, publication format, schedule, price and usage permissions are discussed individually and confirmed in writing before cooperation begins.
       </p>
 
-      <p>
-        For cooperation enquiries, please contact us by email:
+      <p
+        data-en="For commercial partnership enquiries, please contact us:"
+        data-lt="Dėl komercinės partnerystės kreipkitės:">
+        For commercial partnership enquiries, please contact us:
       </p>
 
-      <a class="contact-email"
-         href="mailto:infoadialen@yahoo.com">
+      <a class="contact-email" href="mailto:infoadialen@yahoo.com">
         infoadialen@yahoo.com
       </a>
+
     </div>
   </section>
 
 </main>
 
 <footer>
-  <p>© 2026 ADIALEN TRAVEL. All Rights Reserved.</p>
 
-  <p style="margin-top:8px">
-    Independent European Travel Video Project
+  <p>© 2026 ADIALEN MEDIA TRAVEL. All Rights Reserved.</p>
+
+  <p
+    data-en="International Tourism Media"
+    data-lt="Tarptautinis turizmo medijų projektas">
+    International Tourism Media
   </p>
 
-  <p style="margin-top:8px">
-   <a href="https://www.youtube.com/@adialenadialen3716"
-   target="_blank" rel="noopener">
-  YouTube – Adialen Adialen
-</a>
-</p>
+  <p>
+    <a href="https://www.youtube.com/@adialenadialen3716"
+       target="_blank" rel="noopener">
+      YouTube – Adialen Adialen
+    </a>
+  </p>
 
-<p style="margin-top:8px">
-  <a href="/travel/legal.html">
-    Legal Information & Privacy
-  </a>
-</p>
+  <p>
+    <a href="/travel/legal.html"
+       data-en="Legal Information & Privacy"
+       data-lt="Teisinė informacija ir privatumas">
+      Legal Information & Privacy
+    </a>
+  </p>
+
 </footer>
+
+<script>
+  function setLanguage(language) {
+    document.documentElement.lang = language;
+
+    document.querySelectorAll("[data-en][data-lt]").forEach(function(element) {
+      element.textContent = element.getAttribute("data-" + language);
+    });
+
+    document.getElementById("enButton").classList.toggle("active", language === "en");
+    document.getElementById("ltButton").classList.toggle("active", language === "lt");
+  }
+</script>
 
 </body>
 </html>
-  
